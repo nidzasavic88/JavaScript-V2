@@ -58,11 +58,11 @@ categorySelect.addEventListener("change", async () => {
 
     function showMeal(meal) {
         let mealDiv = document.createElement("div");
-        mealDiv.classList = "singleMeal";
+        mealDiv.classList.add("singleMeal");
 
         let mealImage = document.createElement("img");
         mealImage.setAttribute("src", meal.strMealThumb);
-        mealImage.classList = "mealImage";
+        mealImage.classList.add("mealImage");
 
         let mealName = document.createElement("h5");
         mealName.innerText = meal.strMeal;
