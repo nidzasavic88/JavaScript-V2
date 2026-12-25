@@ -12,10 +12,16 @@ console.log(tasks);
   }
 
       document.getElementById("createTask").addEventListener("click", () => {
-          const taskName = document.getElementById("taskName").value;
+          const taskName = document.getElementById("taskName").value.trim();
+
+
 
           const dateTime = new Date();
           const id = dateTime.getTime();
+
+          if (taskName === "") {
+              return;
+          }
 
           tasks.push({
               id: id,
